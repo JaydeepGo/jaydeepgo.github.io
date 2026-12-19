@@ -5,7 +5,7 @@
 	<subtitle>I am writing about my experiences as a naval navel-gazer.</subtitle>
 	<link href="https://jaydeepgo.com/feed.xml" rel="self" />
 	<link href="https://jaydeepgo.com" />
-	<updated>2021-01-13T00:00:00Z</updated>
+	<updated>2026-12-19T00:00:00Z</updated>
 	<id>https://jaydeepgo.com</id>
 	<author>
 		<name>JaydeepGo</name>
@@ -38,6 +38,15 @@
     &lt;/figure&gt;
 &lt;p&gt;In Progress...&lt;/p&gt;
 &lt;p&gt;Life is good.&lt;/p&gt;
+</content>
+		</entry>
+		
+		<entry>
+			<title>Fake Knight</title>
+			<link href="https://jaydeepgo.com/blog/fake-knight/" />
+			<updated>2026-12-19T00:00:00Z</updated>
+			<id>https://jaydeepgo.com/blog/fake-knight/</id>
+			<content type="html">&lt;p&gt;Hey Queen My Queen!!&lt;/p&gt;
 </content>
 		</entry>
 </feed>
