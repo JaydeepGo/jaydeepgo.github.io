@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 		<url>
@@ -9,35 +10,39 @@
 			<lastmod>2021-01-13</lastmod>
 		</url>
 		<url>
-			<loc>https://jaydeepgo.com/blog/</loc>
-			<lastmod>2024-08-19</lastmod>
-		</url>
-		<url>
-			<loc>https://jaydeepgo.com/hobbies/</loc>
-			<lastmod>2024-08-19</lastmod>
-		</url>
-		<url>
-			<loc>https://jaydeepgo.com/</loc>
-			<lastmod>2024-08-19</lastmod>
-		</url>
-		<url>
-			<loc>https://jaydeepgo.com/projects/</loc>
-			<lastmod>2024-08-19</lastmod>
-		</url>
-		<url>
-			<loc>https://jaydeepgo.com/tags/</loc>
-			<lastmod>2024-08-19</lastmod>
-		</url>
-		<url>
-			<loc>https://jaydeepgo.com/tags/general/</loc>
-			<lastmod>2024-08-19</lastmod>
+			<loc>https://jaydeepgo.com/blog/fake-knight/</loc>
+			<lastmod>2026-12-19</lastmod>
 		</url>
 		<url>
 			<loc>https://jaydeepgo.com/about/</loc>
-			<lastmod>2024-09-11</lastmod>
+			<lastmod>2026-12-19</lastmod>
+		</url>
+		<url>
+			<loc>https://jaydeepgo.com/blog/</loc>
+			<lastmod>2026-12-19</lastmod>
+		</url>
+		<url>
+			<loc>https://jaydeepgo.com/hobbies/</loc>
+			<lastmod>2026-12-19</lastmod>
+		</url>
+		<url>
+			<loc>https://jaydeepgo.com/</loc>
+			<lastmod>2026-12-19</lastmod>
 		</url>
 		<url>
 			<loc>https://jaydeepgo.com/musings/</loc>
-			<lastmod>2024-09-11</lastmod>
+			<lastmod>2026-12-19</lastmod>
+		</url>
+		<url>
+			<loc>https://jaydeepgo.com/projects/</loc>
+			<lastmod>2026-12-19</lastmod>
+		</url>
+		<url>
+			<loc>https://jaydeepgo.com/tags/</loc>
+			<lastmod>2026-12-19</lastmod>
+		</url>
+		<url>
+			<loc>https://jaydeepgo.com/tags/poem/</loc>
+			<lastmod>2026-12-19</lastmod>
 		</url>
 </urlset>

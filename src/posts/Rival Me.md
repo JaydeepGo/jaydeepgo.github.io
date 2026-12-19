@@ -10,5 +10,8 @@ featuredImage: rival-me.jpg
 
 {% figureInsert "rival-me.jpg",  "",  "", "Friendly Rivalry", "Marinka", "", "Larastock", "https://larastock.com/deposit-photo-443753128/"  %}
 
+
+
+
 ## Some Time Later
 
