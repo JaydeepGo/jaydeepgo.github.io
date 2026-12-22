@@ -1,5 +1,6 @@
 ---
-author: "JD"
+authors: 
+  - "JD"
 title: "Rival Me!"
 shortDescription: ""
 summary: "Just a random thought"

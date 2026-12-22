@@ -8,7 +8,10 @@ layout: base.njk
 	<p class="byline">
 		<time class="postlist-date" datetime="{{ date }}">{{ date | postDateString }}</time>
 		by
-		<span class="border-b-2 border-black">{{ author }}</span>
+		{% for person in authors -%}
+			<span class="border-b-2 border-black">{{ person }}</span>
+			{{ " " if not loop.last }}
+		{%- endfor -%}
 	</p>
 	{{ content | safe }}
 </div>

@@ -4,7 +4,7 @@ export default {
 	title: "",
 	shortDescription: "",
 	summary: "",
-	author: site.author,
+	authors: [site.author],
 	layout: "post",
 	tags: "general",
 	permalink: "blog/{{ title | slugify }}/",

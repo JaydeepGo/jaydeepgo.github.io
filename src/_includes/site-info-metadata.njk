@@ -1,12 +1,12 @@
 {% if isPost %}
 	{% set summaryCx = summary %}
-	{% set authorCx = author %}
+	{% set authorCx = authors %}
 	{% set featuredImageCx = featuredImage %}
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta property="og:type" content="article" />
 {% else %}
 	{% set summaryCx = site.summary %}
-	{% set authorCx = site.author %}
+	{% set authorCx = [site.author] %}
 	{% set featuredImageCx = site.profilePic %}
 	<meta name="twitter:card" content="summary" />
 	<meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
 
 <title>{{ title }}</title>
 <meta name="description" content="{{ summaryCx }}" />
-<meta name="author" content="@{{ authorCx }}" />
+<meta name="author" content="@{{ authorCx | join(', @') }}" />
 <link rel="image_src" href="{{ site.url }}{{ featuredImageCx | imagePath | url }}" />
 
 <meta property="og:title" content="{{ title }}" />
