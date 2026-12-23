@@ -2,10 +2,10 @@
 layout: base.njk
 ---
 
-<div class="container min-h-[450px] m-auto pt-14 w-[95%] md:max-w-[55vw] post">
+<article class="container post">
 	<h1 class="post-title">{{ title }}</h1>
-	<p class="text-2xl my-4 post-summary">{{ summary }}</p>
-	<p class="byline">
+	<p class="text-xl my-4 post-summary">{{ summary }}</p>
+	<p class="byline text-right">
 		<time class="postlist-date" datetime="{{ date }}">{{ date | postDateString }}</time>
 		by
 		{% for person in authors -%}
@@ -13,5 +13,5 @@ layout: base.njk
 			{{ " " if not loop.last }}
 		{%- endfor -%}
 	</p>
-	{{ content | safe }}
-</div>
+	<div class="flow my-4">{{ content | safe }}</div>
+</article>

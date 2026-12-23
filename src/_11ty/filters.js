@@ -8,6 +8,6 @@ export default {
 		return DateTime.fromJSDate(dateObj, { zone: "utc" }).toFormat("cccc, dd LLL, yyyy");
 	},
 	imagePath: (imageName) => {
-		return "/images/" + imageName;
+		return "/assets/images/" + imageName;
 	},
 };

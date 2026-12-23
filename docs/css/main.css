@@ -500,8 +500,58 @@ video {
   display: none;
 }
 
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("/assets/fonts/atkinson/atkinson-hyperlegible-regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("/assets/fonts/atkinson/atkinson-hyperlegible-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("/assets/fonts/atkinson/atkinson-hyperlegible-bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("/assets/fonts/outfit/outfit-regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("/assets/fonts/outfit/outfit-bold.woff2") format("woff2");
+}
+
+body {
+  font-family: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  font-size: clamp(1.1875rem, 1.06rem + 0.63vw, 1.75rem);
+  font-size-adjust: from-font;
+}
+
+h1, h2, h3 {
+  font-family: Outfit, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif;
+}
+
 h3 {
-  font-size: 1.125rem;
+  font-size: clamp(1.4375rem, 1.2rem + 1.18vw, 2.5rem);
   font-weight: 700;
 }
 	h1 {
@@ -739,14 +789,14 @@ h3 {
 .pb-5 {
   padding-bottom: 1.25rem;
 }
-.pt-14 {
-  padding-top: 3.5rem;
-}
 .pt-5 {
   padding-top: 1.25rem;
 }
 .text-center {
   text-align: center;
+}
+.text-right {
+  text-align: right;
 }
 .text-2xl {
   font-size: 1.5rem;
@@ -763,6 +813,10 @@ h3 {
 .text-sm {
   font-size: 0.875rem;
   line-height: 1.25rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
 }
 .font-semibold {
   font-weight: 600;
@@ -795,6 +849,9 @@ h3 {
 }
 .filter {
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+.flow > * + * {
+  margin-block-start: var(--flow-space, 1em);
 }
 .hover\:bg-slate-100:hover {
   --tw-bg-opacity: 1;
