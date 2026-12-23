@@ -5,7 +5,7 @@ layout: base.njk
 <article class="container post">
 	<h1 class="post-title">{{ title }}</h1>
 	<p class="text-xl my-4 post-summary">{{ summary }}</p>
-	<p class="byline text-right">
+	<p class="text-xl byline text-right">
 		<time class="postlist-date" datetime="{{ date }}">{{ date | postDateString }}</time>
 		by
 		{% for person in authors -%}
