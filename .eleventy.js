@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import "dotenv/config";
 
 import eleventyNavigationPlugin from "@11ty/eleventy-navigation";
@@ -17,6 +20,14 @@ export default async function (eleventyConfig) {
 	// Access environment variable
 	// process.env.NODE_ENV;
 
+	eleventyConfig.on("eleventy.before", () => {
+		execFileSync("npx", ["postcss", "src/css/main.css", "--o", "docs/css/main.css"], { stdio: "inherit" });
+		site.cssVersion = createHash("sha256")
+			.update(readFileSync(new URL("./docs/css/main.css", import.meta.url)))
+			.digest("hex")
+			.slice(0, 12);
+	});
+
 	// add filters
 	Object.keys(filters).forEach((filterName) => {
 		eleventyConfig.addFilter(filterName, filters[filterName]);
@@ -27,9 +38,8 @@ export default async function (eleventyConfig) {
 		eleventyConfig.addShortcode(shortcodeName, shortcodes[shortcodeName]);
 	});
 
-	eleventyConfig.addWatchTarget("tailwind.config.js");
 	eleventyConfig.addWatchTarget("postcss.config.js");
-	eleventyConfig.addWatchTarget("src/css/tailwind.css");
+	eleventyConfig.addWatchTarget("src/css/main.css");
 
 	eleventyConfig.setDataDeepMerge(false);
 

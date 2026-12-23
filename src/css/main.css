@@ -1,12 +1,83 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@source "../";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+	--font-display: "Outfit", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif";
+	--font-base: "Atkinson Hyperlegible", "system-ui", "sans-serif";
+
+	--color-base-light: #fff6ee;
+	--color-base-dark: #22296b;
+	--color-main-light: #f2ae83;
+	--color-main-dark: #035c9e;
+	--color-imp-light: #11514e;
+	--color-imp-dark: #ed3659;
+	--color-normal-light: #fe9c9b;
+	--color-normal-dark: #fe9600;
+	--color-rest-light: #ffffff;
+	--color-rest-dark: #000000;
+	--color-text-light: #191919;
+	--color-text-dark: #ffffff;
+}
 
 @layer base {
-	h1 {
-		@apply text-4xl md:text-6xl font-bold;
+	@font-face {
+		font-family: "Atkinson Hyperlegible";
+		font-style: normal;
+		font-display: swap;
+		font-weight: 400;
+		src: url("/assets/fonts/atkinson/atkinson-hyperlegible-regular.woff2") format("woff2");
 	}
+
+	@font-face {
+		font-family: "Outfit";
+		font-style: normal;
+		font-display: swap;
+		font-weight: 700;
+		src: url("/assets/fonts/outfit/outfit-bold.woff2") format("woff2");
+	}
+
+	body {
+		font-family: var(--font-base);
+		font-size: clamp(1.1875rem, 1.06rem + 0.63vw, 1.75rem);
+		font-size-adjust: from-font;
+	}
+
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+	}
+
+	h1 {
+		font-size: var(--text-4xl);
+		font-weight: 700;
+	}
+
 	h2 {
-		@apply text-2xl md:text-4xl font-bold;
+		font-size: var(--text-2xl);
+		font-weight: 700;
+	}
+
+	h3 {
+		font-size: clamp(1.4375rem, 1.2rem + 1.18vw, 2.5rem);
+		font-weight: 700;
+	}
+}
+
+@media (width >= 48rem) {
+	h1 {
+		font-size: var(--text-6xl);
+	}
+
+	h2 {
+		font-size: var(--text-4xl);
+	}
+}
+
+@utility flow {
+	& > * + * {
+		margin-block-start: var(--flow-space, 1em);
 	}
 }
